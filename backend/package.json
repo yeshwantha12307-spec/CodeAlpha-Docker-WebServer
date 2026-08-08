@@ -1,0 +1,22 @@
+{
+  "name": "codealpha-docker-backend",
+  "version": "1.0.0",
+  "description": "Production-style backend API for CodeAlpha Docker Web Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "docker",
+    "devops",
+    "codealpha",
+    "nodejs",
+    "api"
+  ],
+  "author": "Yeshwanth",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
